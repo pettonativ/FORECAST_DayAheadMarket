@@ -1,3 +1,4 @@
+from __future__ import annotations
 ### Imports ###
 import pandas as pd
 from datetime import timedelta

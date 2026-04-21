@@ -8,6 +8,8 @@ File containing forecasting-related classes:
     4. Class for obtaining probabilistic price forecasts from predicted curves and observed curves
         (PriceProbabilisticForecaster)
 """
+
+from __future__ import annotations
 import numpy as np
 import pandas as pd
 import pickle

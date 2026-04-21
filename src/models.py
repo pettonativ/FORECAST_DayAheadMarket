@@ -4,6 +4,8 @@ File containing models:
     2. Wrappers of pmdarima's auto_arima for applying SARIMAX with automatic order search
         to each hour and each component of a multivariate hourly time series HourlyAutoARIMA and MultiHourlyAutoARIMA
 """
+
+from __future__ import annotations
 import numpy as np
 import pandas as pd
 import datetime
